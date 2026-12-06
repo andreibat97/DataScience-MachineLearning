@@ -6,21 +6,13 @@ A collection of end-to-end data analytics and machine learning projects built ar
 
 The focus is on clear reasoning: why methods were chosen, how data was validated, and how results translate into actionable recommendations.
 
-## Business Problem & Objectives
-* **Context:** A retail organization planning new branch openings needs an analytical framework to assess candidate locations before committing capital.
-* **Target Variable:** `monthly_sales_thousands` (expected monthly branch sales in thousands).
-* **Goals:**
-  * Audit data completeness, feature distributions, and potential outliers across existing branches.
-  * Diagnose multicollinearity among predictor variables.
-  * Compare Ordinary Least Squares (OLS) against regularized regression techniques—Ridge ($L_2$) and Lasso ($L_1$)—to evaluate predictive accuracy and feature behavior.
+<p align="center">
+  <img src="pictures_generated/1.linear_regression.png" alt="Executive BI Dashboard" width="850">
+</p>
 
-## Dataset Summary
-* **Scope:** 3,000 branches (`branch_id` from `SUC-10001` onward), 8 predictor features, and 1 target variable (`monthly_sales_thousands`).
-* **Completeness:** 0 missing values across all columns (no imputation required).
-* **Key Features:**
-  * **Numeric:** `area_sqm`, `population_3km`, `marketing_budget_thousands`, `nearby_competitors`, `avg_household_income_thousands`
-  * **Categorical:** `location_type` (`Shopping Mall`, `Main Avenue`, `Residential Zone`), `parking` (`Yes`, `No`)
-* **Initial EDA Finding:** `area_sqm` has a median of ~656.85 m² with a maximum of 4,528.8 m², pointing to right-skewness and high-value outliers that warrant attention during preprocessing and modeling.
+<p align="center">
+  👉 <a href="https://github.com/andreibat97/DataScience-MachineLearning/tree/main/pictures_generated" target="_blank"><strong>Business Dashboards </strong></a>
+</p>
 
 ## Methodology & Workflow
 1. **Environment & Data Loading:** Sets up data manipulation, statistical modeling, visualization, and machine learning tools (`pandas`, `numpy`, `matplotlib`, `seaborn`, `statsmodels`, `scikit-learn`, `scipy`) and loads `linear_regression_dataset.csv`.
