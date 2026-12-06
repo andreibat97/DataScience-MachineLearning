@@ -1,4 +1,4 @@
-# Retail Expansion Strategy: Predicting Monthly Branch Sales with Regularized Regression
+# Machine Learning - business-analytics-portfolio with classic models
 
 ## Overview
 Data Analytics Portfolio
