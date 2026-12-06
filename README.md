@@ -15,7 +15,7 @@ The focus is on clear reasoning: why methods were chosen, how data was validated
 </p>
 
 ## Methodology & Workflow
-1. **Environment & Data Loading:** Sets up data manipulation, statistical modeling, visualization, and machine learning tools (`pandas`, `numpy`, `matplotlib`, `seaborn`, `statsmodels`, `scikit-learn`, `scipy`) and loads `linear_regression_dataset.csv`.
+1. **Environment & Data Loading:** Sets up data manipulation, statistical modeling, visualization, and machine learning tools (`pandas`, `numpy`, `matplotlib`, `seaborn`, `statsmodels`, `scikit-learn`, `scipy`) and loads.
 2. **Data Quality & Descriptive Statistics:** Checks dataset dimensions, missing values, sample rows, and summary statistics for numeric features.
 3. **Exploratory Data Analysis (EDA):** Generates univariate distributions (histograms with KDE) across numerical columns to inspect spread, skewness, and extreme values.
 4. **Multicollinearity Diagnostics & Regularized Regression:** Prepares the modeling pipeline to evaluate VIF and compare OLS, Ridge ($L_2$), and Lasso ($L_1$) models (including hyperparameter tuning and pipeline components such as encoding, scaling, and polynomial features).
